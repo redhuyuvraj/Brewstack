@@ -182,3 +182,4 @@ This project is licensed under the MIT License.
 ## 📞 Support
 
 For issues and questions, please create an issue in the repository. 
+https://eu-north-1tl455nio0.auth.eu-north-1.amazoncognito.com/login?client_id=7ckucfga6dc8ut6uo86ijvqbbl&code_challenge=pqvEQE2da9iVbY6ZBmhsgs9K3Ag72z9tMHMZ5QCMp2E&code_challenge_method=S256&redirect_uri=https://d1fqxous9im8t3.cloudfront.net&response_type=code&scope=email+openid+phone&state=bc22a610b2a74634a5ef296a4e46b356
